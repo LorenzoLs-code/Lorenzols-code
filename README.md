@@ -12,7 +12,7 @@ And I don't like vibe coding
 - **AI Assistents** (**not agents** just assistents)
 - Atoms
 
-## Languages I know 
+## Languages ​​I’ve stumbled upon
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
