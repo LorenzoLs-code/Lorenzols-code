@@ -23,7 +23,7 @@ And I don't like vibe coding
 </p>
 
 - **python** — I know a fair amount of *Python*3.
-- **C++** – I begann a game engine, thats why know a littel bit of *C++*(17).
+- **C++** – I begann a game engine, thats why I know a littel bit of *C++*(17).
 - **GLSL** — I just know a littel bit, its used for shaders
 - **Java** – I build a few minecraft mods with *Java*(17/21)
 - **Lua** — basicly python, I used *Lua* because of the minecraft mod CC:Tweaked
