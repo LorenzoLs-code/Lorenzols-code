@@ -28,4 +28,6 @@ And I don't like vibe coding
 - **Java** – I build a few minecraft mods with *Java*(17/21)
 - **Lua** — basicly python, I used *Lua* because of the minecraft mod CC:Tweaked
 
+
+---
 ⚠️ Construction is still underway here.
