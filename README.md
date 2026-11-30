@@ -17,12 +17,14 @@ And I don't like vibe coding
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GLSL-5686A5?style=for-the-badge&logo=opengl&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 </p>
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white"/>
 
 - **python** — I know a fair amount of *Python*3.
 - **C++** – I begann a game engine, thats why know a littel bit of *C++*(17).
+- **GLSL** — I just now a littel bit, its used for shaders
 - **Java** – I build a few minecraft mods with *Java*(17/21)
 - **Lua** — basicly python, I used *Lua* because of the minecraft mod CC:Tweaked
 
