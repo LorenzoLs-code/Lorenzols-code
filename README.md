@@ -1,27 +1,7 @@
-# Hi there 👋, Im LorenzoL
-Im a **hobby** (and frendly) backend developer
+# Good morning
+In case you’re wondering who I am and that’s why you ended up here—well, congratulations, you’ve come to the right place. 
 
-## Programming languages ​​I know and learn
-### 🐍 Python
-Front- & Backend
+## About
+So, I’m a German developer who tends to overthink things, which is why I always have too many projects going on at once.
 
-### C++
-learning (paused)
-
-### Lua
-learning
-
-<!--
-**LorenzoLs-code/Lorenzols-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚠️ Construction is still underway here.
