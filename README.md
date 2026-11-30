@@ -3,7 +3,7 @@ In case you’re wondering who I am and that’s why you ended up here—well, c
 
 ## About
 So, I’m a German developer who tends to overthink things, which is why I always have too many projects going on at once.
-And I don't like vibe coding
+And don't vibe code, you can use AI for help, but don't let it code for you (Where's the fun in that)
 
 ## Interests
 - **Math** (I just like it)
